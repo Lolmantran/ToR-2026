@@ -1,5 +1,18 @@
+# Core (JSCC demo + v1 colour recovery)
 torch
 torchvision
 numpy
 pillow
+scikit-image
 gradio
+
+# v2 colour recovery (DDColor via ModelScope) - heavier, optional
+modelscope
+opencv-python
+addict
+datasets
+timm
+einops
+simplejson
+sortedcontainers
+yapf
