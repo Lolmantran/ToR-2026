@@ -1,0 +1,11 @@
+[2026-10-23 09:50:42] start (D:\Study\ToR 2026\semcom_dota\checkpoints\dota_gray_c4_rician_best.pth, bits=2): -6 dB 22.91  0 dB 25.16  6 dB 27.25  12 dB 28.78
+[2026-10-23 09:50:42] Rician K=0.1, train SNR U[-10.0, 16.0] dB, 12 epochs x 105,000
+[2026-10-23 09:51:39] epoch  1  train 25.09 dB  val -6:22.97  0:25.40  6:27.58  12:29.10  mean 26.26 * (56 s, GPU 76 C)
+[2026-10-23 09:52:42] epoch  2  train 25.17 dB  val -6:23.05  0:25.47  6:27.66  12:29.24  mean 26.36 * (63 s, GPU 78 C)
+[2026-10-23 09:53:59] epoch  3  train 25.18 dB  val -6:23.03  0:25.49  6:27.73  12:29.34  mean 26.40 * (76 s, GPU 79 C)
+[2026-10-23 09:55:16] GPU at 82 C: pausing until 72 C
+[2026-10-23 10:01:03] GPU back to 72 C after 347 s
+[2026-10-23 10:01:22] epoch  4  train 25.23 dB  val -6:23.01  0:25.44  6:27.66  12:29.23  mean 26.34   (444 s, GPU 77 C)
+[2026-10-23 10:02:32] GPU at 82 C: pausing until 72 C
+[2026-10-23 10:10:26] GPU back to 71 C after 474 s
+[2026-10-23 10:10:38] epoch  5  train 25.30 dB  val -6:23.09  0:25.52  6:27.75  12:29.35  mean 26.43 * (556 s, GPU 77 C)

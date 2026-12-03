@@ -1,0 +1,221 @@
+{
+ "layers": [
+  {
+   "name": "adapter.conv1",
+   "kernel": "1x1",
+   "stride": 1,
+   "in": [
+    1,
+    96,
+    96
+   ],
+   "out": [
+    8,
+    96,
+    96
+   ],
+   "params": 16,
+   "macs": 73728
+  },
+  {
+   "name": "adapter.conv2",
+   "kernel": "1x1",
+   "stride": 1,
+   "in": [
+    8,
+    96,
+    96
+   ],
+   "out": [
+    3,
+    96,
+    96
+   ],
+   "params": 27,
+   "macs": 221184
+  },
+  {
+   "name": "enc.conv1",
+   "kernel": "5x5",
+   "stride": 2,
+   "in": [
+    3,
+    96,
+    96
+   ],
+   "out": [
+    16,
+    48,
+    48
+   ],
+   "params": 1216,
+   "macs": 2764800
+  },
+  {
+   "name": "enc.conv2",
+   "kernel": "5x5",
+   "stride": 2,
+   "in": [
+    16,
+    48,
+    48
+   ],
+   "out": [
+    32,
+    24,
+    24
+   ],
+   "params": 12832,
+   "macs": 7372800
+  },
+  {
+   "name": "enc.conv3",
+   "kernel": "5x5",
+   "stride": 1,
+   "in": [
+    32,
+    24,
+    24
+   ],
+   "out": [
+    32,
+    24,
+    24
+   ],
+   "params": 25632,
+   "macs": 14745600
+  },
+  {
+   "name": "enc.conv4",
+   "kernel": "5x5",
+   "stride": 1,
+   "in": [
+    32,
+    24,
+    24
+   ],
+   "out": [
+    32,
+    24,
+    24
+   ],
+   "params": 25632,
+   "macs": 14745600
+  },
+  {
+   "name": "enc.conv5",
+   "kernel": "5x5",
+   "stride": 1,
+   "in": [
+    32,
+    24,
+    24
+   ],
+   "out": [
+    8,
+    24,
+    24
+   ],
+   "params": 6408,
+   "macs": 3686400
+  },
+  {
+   "name": "dec.tconv1",
+   "kernel": "5x5",
+   "stride": 1,
+   "in": [
+    8,
+    24,
+    24
+   ],
+   "out": [
+    32,
+    24,
+    24
+   ],
+   "params": 6432,
+   "macs": 3686400
+  },
+  {
+   "name": "dec.tconv2",
+   "kernel": "5x5",
+   "stride": 1,
+   "in": [
+    32,
+    24,
+    24
+   ],
+   "out": [
+    32,
+    24,
+    24
+   ],
+   "params": 25632,
+   "macs": 14745600
+  },
+  {
+   "name": "dec.tconv3",
+   "kernel": "5x5",
+   "stride": 1,
+   "in": [
+    32,
+    24,
+    24
+   ],
+   "out": [
+    32,
+    24,
+    24
+   ],
+   "params": 25632,
+   "macs": 14745600
+  },
+  {
+   "name": "dec.tconv4",
+   "kernel": "5x5",
+   "stride": 2,
+   "in": [
+    32,
+    24,
+    24
+   ],
+   "out": [
+    16,
+    48,
+    48
+   ],
+   "params": 12816,
+   "macs": 7372800
+  },
+  {
+   "name": "dec.tconv5",
+   "kernel": "5x5",
+   "stride": 2,
+   "in": [
+    16,
+    48,
+    48
+   ],
+   "out": [
+    3,
+    96,
+    96
+   ],
+   "params": 1203,
+   "macs": 2764800
+  }
+ ],
+ "enc_params": 71776,
+ "dec_params": 71719,
+ "prelu_params": 17,
+ "enc_macs": 43614720.0,
+ "dec_macs": 43315200.0,
+ "deit_params": 21671439,
+ "deit_macs": 4240840320.0,
+ "enc_cpu_ms_1thread": 1.2028999999165535,
+ "latent": [
+  8,
+  24,
+  24
+ ]
+}

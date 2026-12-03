@@ -1,0 +1,50 @@
+{
+ "rows": [
+  {
+   "scheme": "Original image",
+   "input": "RGB",
+   "params": null,
+   "macs": null,
+   "bytes": 27648,
+   "saving": 0.0
+  },
+  {
+   "scheme": "JPEG (quality 75)",
+   "input": "RGB",
+   "params": null,
+   "macs": null,
+   "bytes": 1644.0855946882218,
+   "saving": 94.05350985717511
+  },
+  {
+   "scheme": "D-JSCC [8]",
+   "input": "RGB",
+   "params": 78133,
+   "macs": 47010816.0,
+   "bytes": 2304.0,
+   "symbols": 4608,
+   "saving": 91.66666666666666
+  },
+  {
+   "scheme": "U-Net JSCC",
+   "input": "RGB",
+   "params": 1149520,
+   "macs": 1377239040.0,
+   "bytes": 2304.0,
+   "symbols": 4608,
+   "saving": 91.66666666666666
+  },
+  {
+   "scheme": "G-D-JSCC (proposed)",
+   "input": "Gray",
+   "params": 71776,
+   "macs": 43614720.0,
+   "bytes": 1152.0,
+   "symbols": 2304,
+   "saving": 95.83333333333334
+  }
+ ],
+ "bits": 2,
+ "jpeg_gray_bytes": 1528.9528002309469,
+ "n_images": 6928
+}
