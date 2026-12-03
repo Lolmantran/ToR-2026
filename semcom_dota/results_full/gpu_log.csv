@@ -1,0 +1,67 @@
+timestamp, temperature.gpu, power.draw [W], utilization.gpu [%], clocks.current.graphics [MHz]
+2026/10/01 19:54:21.991, 59, 12.05 W, 0 %, 1470 MHz
+2026/10/01 19:54:51.999, 75, 31.04 W, 46 %, 1995 MHz
+2026/10/01 19:55:22.021, 79, 34.56 W, 60 %, 1635 MHz
+2026/10/01 19:55:52.033, 82, 35.29 W, 72 %, 1710 MHz
+2026/10/01 19:56:22.043, 84, 35.88 W, 74 %, 1740 MHz
+2026/10/01 19:56:52.047, 86, 44.12 W, 75 %, 1860 MHz
+2026/10/01 19:57:22.064, 86, 40.91 W, 68 %, 2010 MHz
+2026/10/01 19:57:52.071, 85, 40.22 W, 44 %, 2010 MHz
+2026/10/01 19:58:22.083, 86, 43.00 W, 75 %, 1845 MHz
+2026/10/01 19:58:52.086, 85, 38.00 W, 44 %, 2010 MHz
+2026/10/01 19:59:22.097, 85, 38.14 W, 72 %, 1965 MHz
+2026/10/01 19:59:52.109, 83, 25.10 W, 34 %, 2010 MHz
+2026/10/01 20:00:22.131, 87, 40.83 W, 74 %, 1680 MHz
+2026/10/01 20:00:52.141, 86, 44.15 W, 42 %, 2010 MHz
+2026/10/01 20:01:22.163, 86, 38.08 W, 70 %, 1725 MHz
+2026/10/01 20:01:52.180, 85, 36.31 W, 45 %, 2010 MHz
+2026/10/01 20:02:22.191, 86, 37.75 W, 80 %, 1725 MHz
+2026/10/01 20:02:52.204, 86, 39.22 W, 86 %, 1425 MHz
+2026/10/01 20:03:22.210, 83, 21.51 W, 23 %, 1980 MHz
+2026/10/01 20:03:52.234, 86, 37.36 W, 86 %, 1575 MHz
+2026/10/01 20:04:22.239, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:04:53.371, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:05:23.382, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:05:53.383, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:06:23.387, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:06:53.398, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:07:23.401, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:07:53.412, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:08:23.413, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:08:53.417, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:09:23.427, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:09:53.431, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:10:23.439, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:10:53.447, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:11:23.456, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:11:53.466, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:12:23.469, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:12:53.471, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:13:23.481, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:13:53.486, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:14:23.495, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:14:53.499, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:15:23.507, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:15:53.511, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:16:23.516, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:16:53.525, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:17:23.531, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:17:53.538, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:18:23.540, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:18:53.544, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:19:23.547, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:19:53.562, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:20:23.567, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:20:53.569, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:21:23.571, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:21:53.581, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:22:23.585, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:22:53.589, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:23:23.599, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:23:53.603, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:24:23.606, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:24:53.616, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:25:23.618, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:25:53.624, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:26:23.631, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
+2026/10/01 20:26:53.636, 0, [GPU is lost], 49 %, [GPU access blocked by the operating system]
