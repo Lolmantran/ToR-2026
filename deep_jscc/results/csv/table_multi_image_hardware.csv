@@ -1,0 +1,5 @@
+image,jscc_psnr_db,jpeg_result_gain20,jpeg_result_gain25
+plane,31.29,image lost,33.59
+plane_b,36.52,image lost,not tested
+boat,32.2,12.4,34.37
+cat,28.86,image lost,33.8
