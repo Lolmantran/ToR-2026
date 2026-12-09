@@ -240,3 +240,13 @@ checkpoints_smoke/
 
 # Logs
 *.log
+
+# Local backups of paper sources and superseded result files
+*_before_*.js
+*_before_*.json
+semcom_dota/paper/build_paper_v1.js
+semcom_dota/paper/section3_v1.js
+semcom_dota/results_paper/experiments_threshold.json
+
+# Generated interactive page (~20 MB), rebuilt by sdr/test_txrx_image.py
+deep_jscc/sdr/txrx_image_interactive.html
